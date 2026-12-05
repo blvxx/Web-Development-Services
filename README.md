@@ -1,14 +1,15 @@
 # Веб-разработка для бизнеса — услуги и примеры
 
-<!-- PROFILE_CARD_START -->
-<!-- Approved original 400x400 visual card. Add at assets/profile-card.webp without cropping or resizing. -->
-<!-- PROFILE_CARD_END -->
 > **Клиентская витрина:** здесь собраны услуги, демонстрационные сайты и примеры digital-работ для заказчиков. Для поиска работы и просмотра инженерных доказательств используйте [единое карьерное портфолио](https://blvxx.github.io/portfolio/).
 
 
 **Создание сайтов · Редизайн · Адаптивная вёрстка · HTML · CSS · JavaScript**
 
 Основной проект для презентации услуг по созданию и доработке сайтов. В репозитории собраны демонстрационные сайты, примеры интерфейсов, тесты и материалы по работе с заказчиками.
+
+<!-- PROFILE_CARD_START -->
+<!-- Approved original 400x400 visual card. Add at assets/profile-card.webp without cropping or resizing. -->
+<!-- PROFILE_CARD_END -->
 
 <p align="center">
   <a href="https://blvxx.github.io/Web-Development-Services/"><strong>Открыть веб-портфолио</strong></a> ·
