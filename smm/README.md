@@ -2,7 +2,7 @@
 
 Современная визуальная витрина по SMM и контент-менеджменту.
 
-**[Открыть сайт-портфолио](https://blvxx.github.io/web-development-portfolio/smm/)**
+**[Открыть сайт-портфолио](https://blvxx.github.io/Web-Development-Services/smm/)**
 
 ## Что есть на странице
 
@@ -33,5 +33,5 @@
 
 ## Другие портфолио
 
-- [Веб-разработка](https://blvxx.github.io/web-development-portfolio/)
+- [Веб-разработка](https://blvxx.github.io/Web-Development-Services/)
 - [Инженерное портфолио](https://blvxx.github.io/portfolio/engineering/)
