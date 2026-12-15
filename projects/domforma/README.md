@@ -40,4 +40,4 @@ python -m http.server 8000
 
 ## Демо
 
-[Открыть страницу концепта](https://blvxx.github.io/web-development-portfolio/projects/domforma/)
+[Открыть страницу концепта](https://blvxx.github.io/Web-Development-Services/projects/domforma/)
