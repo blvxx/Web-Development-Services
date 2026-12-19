@@ -21,6 +21,10 @@ on:
       - "tests/**"
       - "requirements-test.txt"
       - ".github/workflows/portfolio-validation.yml"
+      - "AGENTS.md"
+      - "CONTRIBUTING.md"
+      - "SECURITY.md"
+      - ".github/**"
   pull_request:
     paths:
       - "README.md"
@@ -41,6 +45,10 @@ on:
       - "tests/**"
       - "requirements-test.txt"
       - ".github/workflows/portfolio-validation.yml"
+      - "AGENTS.md"
+      - "CONTRIBUTING.md"
+      - "SECURITY.md"
+      - ".github/**"
   workflow_dispatch:
 
 permissions:
